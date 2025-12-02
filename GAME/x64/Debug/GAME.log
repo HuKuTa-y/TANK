@@ -1,0 +1,8 @@
+﻿  GAME.cpp
+C:\Users\Academy\source\repos\GAME\GAME.cpp(217,24): warning C4244: инициализация: преобразование "float" в "int", возможна потеря данных
+C:\Users\Academy\source\repos\GAME\GAME.cpp(296,40): warning C4244: =: преобразование "int" в "float", возможна потеря данных
+C:\Users\Academy\source\repos\GAME\GAME.cpp(297,40): warning C4244: =: преобразование "int" в "float", возможна потеря данных
+C:\Users\Academy\source\repos\GAME\GAME.cpp(306,39): warning C4244: =: преобразование "int" в "float", возможна потеря данных
+  GAME.vcxproj -> C:\Users\Academy\source\repos\GAME\x64\Debug\GAME.exe
+  "pwsh.exe" не является внутренней или внешней
+  командой, исполняемой программой или пакетным файлом.
